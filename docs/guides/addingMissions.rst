@@ -67,7 +67,7 @@ We need to add this to our metadata for the modloader to add it into Astroneer m
 .. code-block:: JSON
 
     "mission_trailheads": [
-        "/Game/Examples/TutorialMod/Missions/MissionTrailhead-TutorialMod"
+        "/Game/Mods/YOUR_USERNAME/TutorialMod/Missions/MissionTrailhead-TutorialMod"
     ]
 
 So the file looks like this:
@@ -86,17 +86,17 @@ So the file looks like this:
             "item_list_entries": {
                 "/Game/Items/ItemTypes/MasterItemList": {
                     "ItemTypes": [
-                        "/Game/Examples/TutorialMod/ExampleItem_IT"
+                        "/Game/Mods/YOUR_USERNAME/TutorialMod/ExampleItem_IT"
                     ]
                 },
                 "/Game/Items/BackpackRail": {
                     "PrinterComponent.Blueprints": [
-                        "/Game/Examples/TutorialMod/ExampleItem_BP"
+                        "/Game/Mods/YOUR_USERNAME/TutorialMod/ExampleItem_BP"
                     ]
                 }
             },
             "mission_trailheads": [
-                "/Game/Examples/TutorialMod/Missions/MissionTrailhead-TutorialMod"
+                "/Game/Mods/YOUR_USERNAME/TutorialMod/Missions/MissionTrailhead-TutorialMod"
             ]
         }
     }
