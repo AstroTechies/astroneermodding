@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UAssetAPI;
 using UAssetAPI.UnrealTypes;
 
@@ -107,6 +107,24 @@ namespace AstroModIntegrator
         /// <param name="prefixWithMod">Whether or not to prefix the message with the current mod name. Defaults to true.</param>
         /// <returns>Whether or not the operation succeeded.</returns>
         public bool LogToDisk(string text, bool prefixWithMod = true);
+
+        /// <summary>
+        /// Get the current version of the game. May return null.
+        /// </summary>
+        /// <returns>The version of the game.</returns>
+        public Version GetGameVersion();
+
+        /// <summary>
+        /// Get whether or not the early access DLC is being used.
+        /// </summary>
+        /// <returns>Whether or not the early access DLC is being used.</returns>
+        public bool GetEarlyAccess();
+
+        /// <summary>
+        /// Get the current version of the integrator. May return null.
+        /// </summary>
+        /// <returns>The version of the integrator.</returns>
+        public Version GetIntegratorVersion();
 
         /// <summary>
         /// Whether or not the custom routine should exit immediately. It is a good idea to check this method occasionally when executing large tasks.
