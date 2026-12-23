@@ -9,7 +9,7 @@ These are the requirements for making custom items with Unreal Engine and the Mo
 Visual Studio
 -------------
 
-Download `Visual Studio <https://visualstudio.microsoft.com/downloads/>`_ 2017 or higher.
+Download `Visual Studio <https://visualstudio.microsoft.com/downloads/>`_ 2019 or higher.
 
 When running the installer, on the "Workloads" page make sure you select "Desktop & Mobile > 
 Desktop development with C++" and "Gaming > Game development with C++".
@@ -42,11 +42,13 @@ This step is not required.
 
 Astroneer uses Wwise as its sound engine. If you want to make mods which play sounds, you may wish to install Wwise.
 
-Go to `Wwise <https://www.audiokinetic.com/en/products/wwise>`_ website and head to ``Get Wwise`` -> ``Download Wwise``.
+Go to the `AudioKinetic <https://www.audiokinetic.com/en/download>`_ website and click "Download Audiokinetic Launcher". Create an account if needed. After the launcher has finished downloading, open the installer.
 
-If you don't already have an account, create one. After wwise installed has finished downloading, open it and select WWISE in the top bar.
+Once the launcher is installed, open it and select "Unreal Engine" in the bar on the left side. If the "Astro" project is not visible, click on "Open other" and navigate to your ModdingKit's Astro.uproject file. Click on "Integrate Wwise in Project..." next to Astro.
 
-Click on latest and change it to ``All`` > ``2019.1`` > ``2019.1.8.7173`` and press install. Once presented with options select these:
+Click on "Latest" and select ``All`` > ``2021.1`` > ``2021.1.14.8108``.
+
+If you do not already have the Wwise SDK, click "Install Wwise ..." under "Wwise SDK". Once presented with options select these:
 
 * Packages
 
@@ -64,18 +66,14 @@ Click on latest and change it to ``All`` > ``2019.1`` > ``2019.1.8.7173`` and pr
 
       * Windows
 
-      * Visual Studio 2017
-
       * Visual Studio 2019
 
+      * Visual Studio 2022
 
-After it has finished installing go to ``Unreal Engine`` tab in the top bar. There press on the burger menu and ``Browse For Project``.
 
-Select the ``Astro.uproject`` file from the AstroTechies ModdingKit in the file picker. 
+Continue through the rest of the prompts to install the Wwise SDK. After it has finished installing, click "Add Wwise to Astro" to return to the previous screen.
 
-Now press ``Integrate WWise into project``. Here select ``All`` > ``2019.1`` > ``2019.1.8.7173``.
-
-In the wwise project path field press on the triangle on the right side and click ``New``.
+Change "Unreal Engine version" to 4.27. Leave "Wwise Project" empty.
 
 Now press the ``Integrate`` button.
 
