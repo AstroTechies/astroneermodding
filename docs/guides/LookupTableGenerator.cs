@@ -175,7 +175,7 @@ string NormalizeJsonString(string json)
     var normalizedObject = SortPropertiesAlphabetically(parsedObject);
 
     // Serialize JObject .
-    return JsonConvert.SerializeObject(normalizedObject, Formatting.Indented);
+    return JsonConvert.SerializeObject(normalizedObject, Newtonsoft.Json.Formatting.Indented);
 }
 
 JObject SortPropertiesAlphabetically(JObject original)
