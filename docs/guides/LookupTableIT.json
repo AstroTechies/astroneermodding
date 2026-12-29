@@ -1,12 +1,12 @@
 {
   "\"Bestefar\"": "/Game/Items/Snails/TerrariumSnail_Glacio_IT",
   "\"Enoki\"": "/Game/Items/Snails/TerrariumSnail_Atrox_IT",
+  "“Misplaced” Cargo": "/Game/Items/ItemTypes/Events/EXO_Cares/ItemType_Wrecked_HazardousContainer_A",
   "\"Princess\"": "/Game/Items/Snails/TerrariumSnail_Vesania_IT",
   "\"Rogal\"": "/Game/Items/Snails/TerrariumSnail_Novus_IT",
   "\"Stilgar\"": "/Game/Items/Snails/TerrariumSnail_Calidor_IT",
   "\"Sylvie\"": "/Game/Items/Snails/TerrariumSnail_Sylva_IT",
   "\"Usagi\"": "/Game/Items/Snails/TerrariumSnail_Desolo_IT",
-  "“Misplaced” Cargo": "/Game/Items/ItemTypes/Events/EXO_Cares/ItemType_Wrecked_HazardousContainer_A",
   "[[/-&>++/\\": "/Game/Items/ItemTypes/Missions/RiftAnchor_RailsA_IT",
   "[]0]\\ ==~|}/! ]{ \\": "/Game/Items/ItemTypes/Missions/RiftAnchor_RailsC_IT",
   "{(}]]~]]&/-% %/~^#)": "/Game/Items/ItemTypes/Missions/RiftAnchor_RailsB_IT",
@@ -88,6 +88,7 @@
   "Chemistry Lab": "/Game/Items/ItemTypes/Components/ResourceCombiner_IT",
   "Clay": "/Game/Items/ItemTypes/Minables/Clay",
   "Coal": "/Game/Items/ItemTypes/Minables/Coal",
+  "Composter": "/Game/Update_2026/Composter/IT_Composter",
   "Compound": [
     "/Game/Items/ItemTypes/Minables/Compound",
     "/Game/U36_Expansion/Planets/OrbitalPlatformMiniPlanet/IT_MiniPlanet_Compound"
@@ -113,10 +114,7 @@
   "Desolo": "/Game/Items/ItemTypes/Intangibles/Planets/Barren",
   "Dewtrunk Seed": "/Game/U36_Expansion/Items/Seeds/ItemType_Seed_Harvestable_Dewtrunk",
   "Diamond": "/Game/Items/ItemTypes/Composites/Diamond",
-  "Display Case": [
-    "/Game/U36_Expansion/MegaStructures/Museum/IT_MuseumDisplayCaseShelf_T1",
-    "/Game/U36_Expansion/MegaStructures/Museum/IT_MuseumDisplayCaseShelf_T2"
-  ],
+  "Display Case": "/Game/U36_Expansion/MegaStructures/Museum/IT_MuseumDisplayCaseShelf_T1",
   "Display Case Platform": "/Game/U36_Expansion/MegaStructures/Museum/IT_MuseumDisplayCase",
   "Distribution Launcher System (DLS) ": "/Game/U36_Expansion/PROTO_ASSETS/Wreck/IT_MS_Wreck",
   "DLS Construction Anchor": "/Game/U36_Expansion/MegaStructures/Anchor/IT_MS_Anchor",
@@ -224,6 +222,7 @@
   "Icon Sign": "/Game/U36_Expansion/Items/IconSignPost/IT_IconSignPost",
   "Ingredient Plinth": "/Game/Items/ItemTypes/Components/IngredientPlinth",
   "Inhibitor Mod": "/Game/Items/ItemTypes/Components/Augment_Inhibitor",
+  "Integrated Large Hydrazine Canister": "/Game/Items/ItemTypes/Components/LiquidCanister_Fixed_T3_IT",
   "Intermodal Terminal": "/Game/U36_Expansion/MegaStructures/Logistics_Complex/IT_LogisticsComplex",
   "Iron": "/Game/Items/ItemTypes/Intermediates/Iron",
   "Jasper Bishop": "/Game/Items/ItemTypes/Collectibles/World_Chesspiece_Bishop02_IT",
@@ -246,10 +245,7 @@
   "Large Canister Ingredient Plinth": "/Game/Items/ItemTypes/Components/LargeResourceCanisterPlinth_IT",
   "Large Curved Platform": "/Game/Items/ItemTypes/Components/Platfrom_Curve_T3x1P4_IT",
   "Large Extended Platform": "/Game/Items/ItemTypes/Components/Platform_Long_T2x2_P6_IT",
-  "Large Fluid & Soil Canister": [
-    "/Game/Items/ItemTypes/Components/LiquidCanister_Fixed_T3_IT",
-    "/Game/Items/ItemTypes/Components/LiquidCanister_T3_IT"
-  ],
+  "Large Fluid & Soil Canister": "/Game/Items/ItemTypes/Components/LiquidCanister_T3_IT",
   "Large Fog Horn": "/Game/Items/ItemTypes/Components/Horn_T3-01_IT",
   "Large Gas Canister": "/Game/Items/ItemTypes/Components/LargeGasCanister_IT",
   "Large Platform A": "/Game/Items/ItemTypes/Components/Platform_Standard_T3x1_P4",
@@ -300,6 +296,7 @@
   "Medium Battery": "/Game/Items/ItemTypes/Components/Battery_Large",
   "Medium Buggy Horn": "/Game/Items/ItemTypes/Components/Horn_T2-01_IT",
   "Medium Canister Ingredient Plinth": "/Game/Items/ItemTypes/Components/MediumResourceCanisterPlinth_IT",
+  "Medium Display Case": "/Game/U36_Expansion/MegaStructures/Museum/IT_MuseumDisplayCaseShelf_T2",
   "Medium Fluid & Soil Canister": "/Game/Items/ItemTypes/Components/LiquidCanister_T2_IT",
   "Medium Gas Canister": "/Game/Items/ItemTypes/Components/MediumGasCanister_IT",
   "Medium Generator": "/Game/Items/ItemTypes/Components/Generator",
@@ -335,6 +332,7 @@
   "Mega-Printer Drone": "/Game/U36_Expansion/MegaStructures/Anchor/IT_MS_Anchor_DronePrinter",
   "Mega-Printer Platform": "/Game/U36_Expansion/MegaStructures/Anchor/IT_MS_Anchor_BuildingPlatform",
   "Mega-Terrain Platform": "/Game/U36_Expansion/MegaStructures/OrbitalPlatform/IT_OrbitalPlatform_TrueFlatPlatform",
+  "Mega-X Platform": "/Game/Update_2026/MegaStructures/CanisterPlatform/IT_X_XL_Platform",
   "Megastructure Component Printer": "/Game/U36_Expansion/MegaStructures/Vending_Machine/IT_VendingMachine",
   "Melodic Mushroom": "/Game/U36_Expansion/Items/MusicalMushroom/IT_MusicalMushroom",
   "Methane": "/Game/Items/ItemTypes/Gases/Methane",
@@ -360,7 +358,7 @@
   "Omnugget": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Item6_IT",
   "Orange Firework": "/Game/Items/ItemTypes/Fireworks/ItemType_Firework_Rocket_Base_Orange",
   "Orbital Platform": "/Game/U36_Expansion/Items/TEMP/IT_OPSpawner",
-  "Orbital Platform Launch Tube": "/Game/U36_Expansion/PROTO_ASSETS/Wreck/IT_MS_WreckOPDoor",
+  "Orbital Platform Loading Chamber": "/Game/U36_Expansion/PROTO_ASSETS/Wreck/IT_MS_WreckOPDoor",
   "Orbital Platform Stage 1 Package": "/Game/U36_Expansion/MegaStructures/OrbitalPlatform/IT_OrbitalPlatform_Package1",
   "Orbital Platform Stage 2 Package": "/Game/U36_Expansion/MegaStructures/OrbitalPlatform/IT_OrbitalPlatform_Package2",
   "Orbital Platform Stage 3 Package": "/Game/U36_Expansion/MegaStructures/OrbitalPlatform/IT_OrbitalPlatform_Package3",
@@ -473,11 +471,9 @@
   "Spewflower Sample": "/Game/Items/ItemTypes/Researchables/Hazards/ItemType_Researchable_Spewer_01",
   "Sphalerite": "/Game/Items/ItemTypes/Minables/Sphalerite",
   "Sphere": "/Game/U36_Expansion/Planets/OrbitalPlatformMiniPlanet/IT_MiniPlanet_Sphere",
-  "Spinelily Seed": [
-    "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Lily_01",
-    "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Lily_02",
-    "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Lily_03"
-  ],
+  "Spinelily Seed A": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Lily_01",
+  "Spinelily Seed B": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Lily_02",
+  "Spinelily Seed C": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Lily_03",
   "Splitter": "/Game/Items/ItemTypes/Components/Splitter_3Way_IT",
   "Sputnik Satellite": "/Game/Items/ItemTypes/WandererProbes/WandererProbe_Sputnik",
   "Squasholine": "/Game/Scenarios/Limited/2020_LTE_Halloween/ItemDrive_Resource1_2020_LTE_Halloween",
@@ -540,18 +536,13 @@
     "/Game/Items/ItemTypes/Destructibles/Destructible_PlacementActor_MissionA_IT",
     "/Game/Items/ItemTypes/Destructibles/Destructible_PlacementActor_MissionB_IT"
   ],
+  "Vehicle Port": "/Game/Update_2026/MegaStructures/VehiclePort/IT_VehiclePort",
   "Vesania": "/Game/Items/ItemTypes/Intangibles/Planets/Exotic",
   "Violet Firework": "/Game/Items/ItemTypes/Fireworks/ItemType_Firework_Rocket_Base_Violet",
   "Voyager 2 Probe": "/Game/Items/ItemTypes/WandererProbes/WandererProbe_Voy2",
   "VTOL": "/Game/Vehicles/VTOL/VTOL_IT",
-  "Walkway": [
-    "/Game/U36_Expansion/Items/Splines/IT_SplinePost_Short",
-    "/Game/U36_Expansion/Items/Splines/IT_SplinePost_Tall"
-  ],
-  "Walkway Bundle": [
-    "/Game/U36_Expansion/Items/Splines/IT_SplinePost_ShortBundle",
-    "/Game/U36_Expansion/Items/Splines/IT_SplinePost_TallBundle"
-  ],
+  "Walkway": "/Game/U36_Expansion/Items/Splines/IT_SplinePost_Short",
+  "Walkway Bundle": "/Game/U36_Expansion/Items/Splines/IT_SplinePost_ShortBundle",
   "Wheezeweed Seed": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Knocker_Whoop_01",
   "Wide Mod": "/Game/Items/ItemTypes/Components/Augment_BroadBrush",
   "Wild Sturdysquash": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Parent_IT",
